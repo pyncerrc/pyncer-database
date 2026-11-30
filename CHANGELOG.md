@@ -1,6 +1,6 @@
 # Change Log
 
-## 1.5.2 - Unreleased
+## 1.6.0 - 2026-11-30
 
 ### Changed
 
